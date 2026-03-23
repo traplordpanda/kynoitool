@@ -1,0 +1,1 @@
+"""Reusable Noita management primitives."""

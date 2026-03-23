@@ -1,0 +1,58 @@
+<Stats BUILD_NAME="Noita-Build-Jan 25 2025-15:55:41" >
+  <stats biomes_visited_with_wands="24" damage_taken="439.191" dead="1" death_count="0" death_pos.x="-1905.04" death_pos.y="5239.02" enemies_killed="950" gold="6399" gold_all="9574" gold_infinite="0" healed="1571.85" heart_containers="0" hp="100" items="89" kicks="39" killed_by="Torjuntalaite | projectile" killed_by_extra="" places_visited="24" playtime="9231.52" playtime_str="2:33:51" projectiles_shot="56282" streaks="0" teleports="6" wands_edited="35" world_seed="585109126" >
+  </stats>
+  <biome_baseline biomes_visited_with_wands="3" damage_taken="4.86966" dead="0" death_count="0" death_pos.x="0" death_pos.y="0" enemies_killed="33" gold="303" gold_all="1143" gold_infinite="0" healed="0" heart_containers="0" hp="100" items="11" kicks="20" killed_by="" killed_by_extra="" places_visited="3" playtime="737.783" playtime_str="0:12:17" projectiles_shot="171" streaks="0" teleports="0" wands_edited="5" world_seed="585109126" >
+  </biome_baseline>
+  <item_map>
+  </item_map>
+  <biomes_visited>
+    <E key="$biome_boss_sky" value="1" >
+    </E>
+    <E key="$biome_boss_victoryroom" value="1" >
+    </E>
+    <E key="$biome_coalmine" value="1" >
+    </E>
+    <E key="$biome_coalmine_alt" value="1" >
+    </E>
+    <E key="$biome_desert" value="1" >
+    </E>
+    <E key="$biome_dragoncave" value="1" >
+    </E>
+    <E key="$biome_excavationsite" value="1" >
+    </E>
+    <E key="$biome_fun" value="1" >
+    </E>
+    <E key="$biome_fungicave" value="1" >
+    </E>
+    <E key="$biome_gold" value="1" >
+    </E>
+    <E key="$biome_holymountain" value="1" >
+    </E>
+    <E key="$biome_orbroom" value="1" >
+    </E>
+    <E key="$biome_pyramid" value="1" >
+    </E>
+    <E key="$biome_rainforest" value="1" >
+    </E>
+    <E key="$biome_robobase" value="1" >
+    </E>
+    <E key="$biome_sandcave" value="1" >
+    </E>
+    <E key="$biome_secret_lab" value="1" >
+    </E>
+    <E key="$biome_snowcastle" value="1" >
+    </E>
+    <E key="$biome_snowcave" value="1" >
+    </E>
+    <E key="$biome_watchtower" value="1" >
+    </E>
+    <E key="$biome_water" value="1" >
+    </E>
+    <E key="$biome_winter" value="1" >
+    </E>
+    <E key="$biome_wizardcave" value="1" >
+    </E>
+    <E key="???" value="1" >
+    </E>
+  </biomes_visited>
+</Stats>

@@ -3,8 +3,14 @@ name = "kynoitool"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 dependencies = [
-    "aiofiles>=25.1.0",
+    "anyio>=4.11.0",
+    "psutil>=7.1.0",
     "textual>=8.1.1",
+    "pytest>=8.4.2",
+    "pytest-asyncio>=1.2.0",
 ]
+
+[project.scripts]
+knt = "kynoitool.cli:main"
